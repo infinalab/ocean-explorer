@@ -564,7 +564,7 @@ html[data-lang='en'] .cp-en { font-size: 2rem; opacity: 1; }
   .dock-label { font-size: 0.6rem; }
   .dock-label .bi-en { display: none; }
   html[data-lang='en'] .dock-label .bi-en { display: inline; }
-  .sub-wrap { top: 24%; right: 30px; width: 140px; }
+  .sub-wrap { top: 46%; right: 30px; width: 140px; }
   .gauge { right: 6px; width: 10px; top: 80px; bottom: calc(150px + var(--safe-b)); }
   .landmark-card { left: 12px; top: -30px; max-width: 70vw; padding: 8px 12px; }
   .landmark.alt .landmark-card { right: 22px; }
