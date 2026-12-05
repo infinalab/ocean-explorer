@@ -1,0 +1,283 @@
+/* ---------------- Creature sprites in the ocean ---------------- */
+.creature {
+  position: absolute;
+  z-index: 3;
+  display: block;
+  border-radius: 24px;
+  -webkit-tap-highlight-color: transparent;
+}
+.creature.bio,
+.creature.sonar-hit {
+  z-index: 6; /* above the darkness overlay */
+}
+.creature .swim,
+.creature .flip,
+.creature .bob {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.creature .creature-art {
+  width: 100%;
+  height: 100%;
+  transition: filter 0.3s, transform 0.3s;
+}
+.creature:hover .creature-art,
+.creature:focus-visible .creature-art {
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.55)) brightness(1.08);
+  transform: scale(1.04);
+}
+.creature.bio .creature-art {
+  filter: drop-shadow(0 0 8px rgba(120, 230, 255, 0.4));
+}
+.creature.selected .creature-art {
+  filter: drop-shadow(0 0 18px rgba(255, 230, 140, 0.9));
+}
+
+.creature.deep::before {
+  content: '';
+  position: absolute;
+  inset: -30%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(120, 170, 255, 0.16), rgba(120, 170, 255, 0.05) 60%, transparent);
+  pointer-events: none;
+}
+.creature.deep .creature-art {
+  filter: brightness(1.15) drop-shadow(0 0 6px rgba(170, 210, 255, 0.35));
+}
+.creature.deep.bio .creature-art {
+  filter: brightness(1.1) drop-shadow(0 0 10px rgba(120, 230, 255, 0.55));
+}
+
+/* Swimmers travel back and forth, flipping at each end. Art faces left by default. */
+.creature.swimmer {
+  /* animate the button itself so the tap target follows the animal */
+  animation: swim var(--dur) ease-in-out var(--delay) infinite;
+}
+@keyframes swim {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(var(--dx)); }
+}
+.creature.swimmer.starts-right .flip {
+  animation: flip-r var(--dur) linear var(--delay) infinite;
+}
+.creature.swimmer.starts-left .flip {
+  animation: flip-l var(--dur) linear var(--delay) infinite;
+}
+@keyframes flip-r {
+  0%, 49.9% { transform: scaleX(-1); }
+  50%, 100% { transform: scaleX(1); }
+}
+@keyframes flip-l {
+  0%, 49.9% { transform: scaleX(1); }
+  50%, 100% { transform: scaleX(-1); }
+}
+.creature .bob {
+  animation: bob 5.5s ease-in-out var(--delay) infinite;
+}
+@keyframes bob {
+  50% { transform: translateY(-6px); }
+}
+.creature.drifter .bob {
+  animation: drift 9s ease-in-out var(--delay) infinite;
+}
+@keyframes drift {
+  0%, 100% { transform: translateY(10px); }
+  50% { transform: translateY(-22px); }
+}
+.creature.benthic .bob {
+  animation: none;
+}
+.ledge {
+  position: absolute;
+  bottom: -14px;
+  height: 30px;
+  width: 140%;
+  border-radius: 50% 50% 18px 18px / 70% 70% 18px 18px;
+  background: linear-gradient(to bottom, rgba(70, 90, 110, 0.85), rgba(10, 20, 30, 0.9));
+  z-index: -1;
+}
+.ledge.left { left: -40%; }
+.ledge.right { right: -40%; }
+
+.sparkle {
+  position: absolute;
+  top: -6px;
+  right: 6px;
+  width: 16px;
+  height: 16px;
+  background: radial-gradient(circle, #fff 0 20%, rgba(255, 240, 180, 0.8) 30%, transparent 70%);
+  animation: twinkle 2.2s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.6); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Sonar reveal */
+.sonar-ghost {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: sonar-ghost 3.4s ease-out forwards;
+}
+.sonar-ghost.sil :is(path, ellipse, circle, rect, polygon, line) {
+  fill: rgba(80, 255, 200, 0.35) !important;
+  stroke: #6fffd0 !important;
+  stroke-width: 2px;
+}
+@keyframes sonar-ghost {
+  0% { opacity: 0; }
+  15% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Silhouette (undiscovered in collection, mystery game) */
+.creature-art.sil :is(path, ellipse, circle, rect, polygon, line) {
+  fill: #0a1a2c !important;
+  stroke: #0a1a2c !important;
+}
+.creature-art.sil .glow,
+.creature-art.sil .eye {
+  display: none;
+}
+
+/* ---------------- Body-part animations inside artwork ---------------- */
+.creature-art :is(.fx-tail, .fx-fin, .fx-fluke, .fx-sway, .fx-arms, .fx-arms-octo, .jelly-bell, .angler-rod, .ear-l, .ear-r, .wing-l, .wing-r, .seahorse-fin, .fx-legs, .claw-l, .claw-r, .prop) {
+  transform-box: view-box;
+}
+.fx-tail { animation: tail 1.6s ease-in-out infinite; }
+@keyframes tail {
+  50% { transform: rotate(9deg); }
+  0%, 100% { transform: rotate(-9deg); }
+}
+.fx-fluke { animation: fluke 3s ease-in-out infinite; }
+@keyframes fluke {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
+}
+.fx-fin { animation: fin 1.4s ease-in-out infinite; }
+@keyframes fin {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(10deg); }
+}
+.fx-sway { animation: sway 4s ease-in-out infinite; }
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+.fx-arms { animation: arms 3.2s ease-in-out infinite; }
+@keyframes arms {
+  0%, 100% { transform: scaleY(1) rotate(0); }
+  50% { transform: scaleY(0.92) rotate(2deg); }
+}
+.fx-arms-octo { animation: arms-octo 4s ease-in-out infinite; }
+@keyframes arms-octo {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(1.06, 0.94); }
+}
+.fx-undulate { animation: undulate 3s ease-in-out infinite; transform-box: fill-box; }
+@keyframes undulate {
+  0%, 100% { transform: skewY(-1.5deg); }
+  50% { transform: skewY(1.5deg); }
+}
+.jelly-bell { animation: bell 2.4s ease-in-out infinite; }
+@keyframes bell {
+  0%, 100% { transform: scale(1, 1); }
+  40% { transform: scale(0.88, 1.06); }
+}
+.ear-l { animation: ear-l 1.8s ease-in-out infinite; }
+.ear-r { animation: ear-r 1.8s ease-in-out infinite; }
+@keyframes ear-l { 50% { transform: rotate(14deg); } }
+@keyframes ear-r { 50% { transform: rotate(-14deg); } }
+.wing-l { animation: ear-l 0.9s ease-in-out infinite; }
+.wing-r { animation: ear-r 0.9s ease-in-out infinite; }
+.seahorse-fin { animation: fin 0.35s linear infinite; }
+.fx-legs { animation: legs 1.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center top; }
+@keyframes legs { 50% { transform: skewX(4deg); } }
+.angler-rod { animation: rod 3s ease-in-out infinite; }
+@keyframes rod { 50% { transform: rotate(-6deg); } }
+.creature-art .glow.ph { animation: ph 3s ease-in-out infinite; }
+.creature-art .glow.lure { animation: lure 2.2s ease-in-out infinite; }
+@keyframes ph {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+@keyframes lure {
+  0%, 100% { opacity: 0.7; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+.creature-art .glow { transform-box: fill-box; transform-origin: center; }
+.comb-row { animation: comb 1.2s linear infinite; }
+@keyframes comb { to { stroke-dashoffset: -12; } }
+.creature-art .rainbow-grad + * {}
+.spout { opacity: 0; }
+.blue-ring { animation: blue-ring 2.5s ease-in-out infinite; }
+@keyframes blue-ring { 50% { stroke: #57a9ff; stroke-width: 2.8px; } }
+.prop { animation: prop 0.4s linear infinite; }
+@keyframes prop { 50% { transform: scaleY(0.2); } }
+.fx-bob { animation: bob 3s ease-in-out infinite; }
+.fx-whip { animation: sway 3s ease-in-out infinite; transform-box: fill-box; transform-origin: top; }
+.puffer-body { transition: rx 0.35s cubic-bezier(.3, 1.6, .5, 1), ry 0.35s cubic-bezier(.3, 1.6, .5, 1); }
+
+/* ---------------- Behaviors (panel stage) ---------------- */
+.cp-art.acting.beh-jelly-pulse .creature-art { animation: jelly-swim 2.4s ease-in-out; }
+@keyframes jelly-swim {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(-28px) scale(0.95, 1.05); }
+  60% { transform: translateY(-36px); }
+  100% { transform: translateY(0); }
+}
+.cp-art.acting.beh-jelly-pulse .jelly-bell { animation-duration: 0.8s; }
+.cp-art.acting.beh-whale-breathe .creature-art { animation: whale-rise 3.2s ease-in-out; }
+.cp-art.acting.beh-whale-breathe .spout { animation: spout 3.2s ease-out; }
+@keyframes whale-rise {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  30%, 70% { transform: translateY(-34px) rotate(-6deg); }
+}
+@keyframes spout {
+  0%, 30% { opacity: 0; transform: scale(0.3) translateY(10px); }
+  45% { opacity: 1; transform: scale(1) translateY(0); }
+  80% { opacity: 0.6; transform: scale(1.3) translateY(-12px); }
+  100% { opacity: 0; }
+}
+.cp-art.acting.beh-seahorse-swim .creature-art { animation: seahorse 2.4s ease-in-out; }
+.cp-art.acting.beh-seahorse-swim .seahorse-fin { animation-duration: 0.12s; }
+@keyframes seahorse {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(-10px, -18px); }
+  50% { transform: translate(-22px, -6px); }
+  75% { transform: translate(-10px, -20px); }
+}
+.cp-art.acting.beh-squid-ink .creature-art { animation: squid-dart 2.4s cubic-bezier(.2, .9, .3, 1); }
+@keyframes squid-dart {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-60px); }
+  100% { transform: translateX(0); }
+}
+.ink-cloud { animation: ink 2.6s ease-out forwards; transform-box: fill-box; transform-origin: left center; }
+@keyframes ink {
+  0% { opacity: 0; transform: scale(0.3); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.8); }
+}
+.cp-art.acting.beh-comb-rainbow .comb-row { animation-duration: 0.35s; stroke-width: 4px; }
+.cp-art.acting.beh-comb-rainbow .creature-art { animation: rainbow 2.4s linear; }
+@keyframes rainbow { to { filter: hue-rotate(360deg) brightness(1.2); } }
+.cp-art.flashing .creature-art { filter: drop-shadow(0 0 22px rgba(120, 240, 255, 0.95)) brightness(1.35); }
+.cp-art.flashing .glow { animation: flash-glow 0.4s ease-in-out 6 alternate !important; }
+@keyframes flash-glow { from { opacity: 0.3; } to { opacity: 1; transform: scale(1.6); } }
+.mucus { animation: ink 2.4s ease-out forwards; }
+.cp-art.acting.beh-curl-up .creature-art { animation: curl 2.4s ease-in-out; }
+@keyframes curl {
+  0%, 100% { transform: none; }
+  30%, 70% { transform: scale(0.55, 0.85) rotate(-200deg); }
+}
+.cp-art.acting.beh-spin .creature-art { animation: spin 1.6s ease-in-out; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.cp-art.acting.beh-octopus-color .fx-arms-octo { animation-duration: 1.2s; }
+.cp-art.acting.beh-shark-teeth .creature-art { animation: none; }
+.cp-art.lure-off .lure { opacity: 0 !important; animation: none !important; }
+.cp-art.acting.beh-puffer-inflate .creature-art { animation: puff 0.5s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes puff { 50% { transform: scale(1.08); } }

@@ -1,0 +1,191 @@
+:root {
+  --font: ui-rounded, 'SF Pro Rounded', 'Nunito', 'Varela Round', system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif;
+  --ink: #f3fbff;
+  --ink-soft: rgba(233, 247, 255, 0.78);
+  --glass: rgba(6, 26, 46, 0.62);
+  --glass-strong: rgba(5, 20, 36, 0.86);
+  --line: rgba(190, 235, 255, 0.18);
+  --accent: #ffc94a;
+  --accent-2: #5fe3d0;
+  --coral: #ff7a6b;
+  --z-sunlight: #3fc6e0;
+  --z-twilight: #2f6fd1;
+  --z-midnight: #5b4fd6;
+  --z-abyssal: #3a3f8f;
+  --z-hadal: #23284d;
+  --radius: 22px;
+  --water-top: rgb(77, 208, 225);
+  --water-bot: rgb(32, 160, 205);
+  --dark: 0;
+  --sun: 1;
+  --fx: 50vw;
+  --fy: 50vh;
+  --vhpx: 100vh;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+  background: #020610;
+}
+
+html.modal-open {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--ink);
+  background: transparent;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+  line-height: 1.45;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+a {
+  color: #9fe7ff;
+}
+
+img,
+svg {
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* Bilingual text */
+.bi {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.bi-en {
+  opacity: 0.78;
+  font-size: 0.86em;
+  letter-spacing: 0.01em;
+}
+.bi .bi-en {
+  margin-top: 0.12em;
+}
+.bi-sep {
+  opacity: 0.5;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Buttons */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28), 0 8px 24px rgba(0, 30, 60, 0.18);
+  font-weight: 700;
+  font-size: 1.02rem;
+  transition: transform 0.15s ease, background 0.2s;
+  text-align: left;
+}
+.pill-btn:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+.pill-btn:active {
+  transform: scale(0.97);
+}
+.pill-btn.primary {
+  background: var(--accent);
+  color: #3b2600;
+  box-shadow: 0 10px 30px rgba(255, 190, 60, 0.45);
+}
+.pill-btn.ghost {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--line);
+}
+.pill-btn.glow {
+  background: rgba(95, 227, 208, 0.18);
+  box-shadow: inset 0 0 0 1.5px rgba(95, 227, 208, 0.6), 0 0 30px rgba(95, 227, 208, 0.35);
+}
+.pill-btn .bi-en {
+  font-weight: 600;
+}
+
+.round-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.round-btn.on {
+  color: var(--accent);
+}
+.chip-btn {
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 700;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+html.reduced-motion *,
+html.reduced-motion *::before,
+html.reduced-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}

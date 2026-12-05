@@ -1,0 +1,717 @@
+{
+  "abyssal-brittle-star": {
+    "file": "photos/abyssal-brittle-star.jpg",
+    "title": "File:Ophiura ophiura.jpg",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ophiura_ophiura.jpg"
+  },
+  "abyssal-red-prawn": {
+    "file": "photos/abyssal-red-prawn.jpg",
+    "title": "File:Benthesicymus crenatus (10.3897-zookeys.838.33051) Figure 1.jpg",
+    "author": "Yang C-H, Chan T-Y (2019) New records of Benthesicymus Bate, 1881 (Dendrobranchiata, Penaeoidea, Benthesicymidae) from the abyssal depths of Taiwan. ZooKeys 838",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Benthesicymus_crenatus_(10.3897-zookeys.838.33051)_Figure_1.jpg"
+  },
+  "abyssal-squat-lobster": {
+    "file": "photos/abyssal-squat-lobster.jpg",
+    "title": "File:Munidopsis tridentata.jpg",
+    "author": "Picture taken by S. Bernhardt.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Munidopsis_tridentata.jpg"
+  },
+  "antarctic-krill": {
+    "file": "photos/antarctic-krill.jpg",
+    "title": "File:Antarctic krill (Euphausia superba).jpg",
+    "author": "Krill666.jpg: Uwe Kils I am willing to give the image in 1700 resolution to Wikipedia Uwe Kils",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Antarctic_krill_(Euphausia_superba).jpg"
+  },
+  "atlantic-bluefin-tuna": {
+    "file": "photos/atlantic-bluefin-tuna.jpg",
+    "title": "File:Bluefin-big.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg"
+  },
+  "atolla-jelly": {
+    "file": "photos/atolla-jelly.jpg",
+    "title": "File:Atolla wyvillei (Operation Deep Scope 2004).jpg",
+    "author": "NOAA Ocean Explorer from USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atolla_wyvillei_(Operation_Deep_Scope_2004).jpg"
+  },
+  "big-red-jelly": {
+    "file": "photos/big-red-jelly.jpg",
+    "title": "File:Tiburonia granrojo- noaa expl0827.jpg",
+    "author": "NOAA/Monterey Bay Aquarium Research Institute",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiburonia_granrojo-_noaa_expl0827.jpg"
+  },
+  "bigfin-squid": {
+    "file": "photos/bigfin-squid.jpg",
+    "title": "File:LongArmSquid.jpg",
+    "author": "NOAA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:LongArmSquid.jpg"
+  },
+  "blue-ringed-octopus": {
+    "file": "photos/blue-ringed-octopus.jpg",
+    "title": "File:Hapalochlaena lunulata2.JPG",
+    "author": "Jens Petersen",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hapalochlaena_lunulata2.JPG"
+  },
+  "blue-tang": {
+    "file": "photos/blue-tang.jpg",
+    "title": "File:Paletten-Doktorfisch Münster.JPG",
+    "author": "DerHans04",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_M%C3%BCnster.JPG"
+  },
+  "blue-whale": {
+    "file": "photos/blue-whale.jpg",
+    "title": "File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+    "author": "NOAA Photo Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg"
+  },
+  "bluntnose-sixgill-shark": {
+    "file": "photos/bluntnose-sixgill-shark.jpg",
+    "title": "File:Hexanchus griseus.jpg",
+    "author": "Operation Deep Scope 2005 Expedition: NOAA Office of Ocean Exploration; Harbor Branch Oceanographic Institution",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hexanchus_griseus.jpg"
+  },
+  "bottlenose-dolphin": {
+    "file": "photos/bottlenose-dolphin.jpg",
+    "title": "File:Tursiops truncatus 01-cropped.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg"
+  },
+  "box-jellyfish": {
+    "file": "photos/box-jellyfish.jpg",
+    "title": "File:Chironex fleckeri (sea wasp).jpg",
+    "author": "GFS",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Chironex_fleckeri_(sea_wasp).jpg"
+  },
+  "bristlemouth": {
+    "file": "photos/bristlemouth.jpg",
+    "title": "File:Cyclothone microdon1.jpg",
+    "author": "Emma Kissling",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cyclothone_microdon1.jpg"
+  },
+  "butterflyfish": {
+    "file": "photos/butterflyfish.jpg",
+    "title": "File:Pacific double-saddle butterflyfish (Chaetodon ulietensis) and other Chaetodon Moorea.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pacific_double-saddle_butterflyfish_(Chaetodon_ulietensis)_and_other_Chaetodon_Moorea.jpg"
+  },
+  "cayman-vent-shrimp": {
+    "file": "photos/cayman-vent-shrimp.jpg",
+    "title": "File:Beebe ShrimpChimney Close.jpg",
+    "author": "Wünderbrot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beebe_ShrimpChimney_Close.jpg"
+  },
+  "challenger-deep-amphipod": {
+    "file": "photos/challenger-deep-amphipod.jpg",
+    "title": "File:Hirondellea gigas.jpg",
+    "author": "Daiju Azuma",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hirondellea_gigas.jpg"
+  },
+  "chambered-nautilus": {
+    "file": "photos/chambered-nautilus.jpg",
+    "title": "File:Nautilus pompilius (detail).jpg",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius_(detail).jpg"
+  },
+  "clownfish": {
+    "file": "photos/clownfish.jpg",
+    "title": "File:Clown_fish_in_the_Andaman_Coral_Reef.jpg",
+    "author": "Ritiks",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clown_fish_in_the_Andaman_Coral_Reef.jpg"
+  },
+  "cockeyed-squid": {
+    "file": "photos/cockeyed-squid.jpg",
+    "title": "File:Histioteuthis NOAA (cropped and rotated).jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Histioteuthis_NOAA_(cropped_and_rotated).jpg"
+  },
+  "coelacanth": {
+    "file": "photos/coelacanth.jpg",
+    "title": "File:Latimeria Chalumnae - Coelacanth - NHMW.jpg",
+    "author": "Alberto Fernandez Fernandez",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Latimeria_Chalumnae_-_Coelacanth_-_NHMW.jpg"
+  },
+  "cold-water-coral": {
+    "file": "photos/cold-water-coral.jpg",
+    "title": "File:Lophohelia affinis (YPM IZ 004774.CN).jpeg",
+    "author": "Eric A. Lazo-Wasem",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lophohelia_affinis_(YPM_IZ_004774.CN).jpeg"
+  },
+  "comb-jelly": {
+    "file": "photos/comb-jelly.jpg",
+    "title": "File:Bathocyroe fosteri.jpg",
+    "author": "Photo courtesy of Marsh Youngbluth",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathocyroe_fosteri.jpg"
+  },
+  "common-octopus": {
+    "file": "photos/common-octopus.jpg",
+    "title": "File:Octopus2.jpg",
+    "author": "albert kok",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+  },
+  "cuviers-beaked-whale": {
+    "file": "photos/cuviers-beaked-whale.jpg",
+    "title": "File:Ziphius carvirostris.jpg",
+    "author": "Jörg Mazur",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ziphius_carvirostris.jpg"
+  },
+  "diatom": {
+    "file": "photos/diatom.jpg",
+    "title": "File:Bacillaria paxillifera.jpg",
+    "author": "alexandra",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bacillaria_paxillifera.jpg"
+  },
+  "dugong": {
+    "file": "photos/dugong.jpg",
+    "title": "File:Dugong.JPG",
+    "author": "Gejuni",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
+  },
+  "dumbo-octopus": {
+    "file": "photos/dumbo-octopus.jpg",
+    "title": "File:Dumbo-hires (cropped).jpg",
+    "author": "NOAA Okeanos Explorer",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg"
+  },
+  "emperor-penguin": {
+    "file": "photos/emperor-penguin.jpg",
+    "title": "File:Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg",
+    "author": "Ian Duffy from UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+  },
+  "fangtooth": {
+    "file": "photos/fangtooth.jpg",
+    "title": "File:Anoplogaster cornuta SI.jpg",
+    "author": "Sandra Raredon/Smithsonian Institution",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Anoplogaster_cornuta_SI.jpg"
+  },
+  "flying-fish": {
+    "file": "photos/flying-fish.jpg",
+    "title": "File:Sailfin flyingfish.jpg",
+    "author": "David Starr Jordan and Barton Warren Evermann",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sailfin_flyingfish.jpg"
+  },
+  "football-fish": {
+    "file": "photos/football-fish.jpg",
+    "title": "File:Himantolophus groenlandicus by OpenCage.jpg",
+    "author": "Unknown",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Himantolophus_groenlandicus_by_OpenCage.jpg"
+  },
+  "foraminifera": {
+    "file": "photos/foraminifera.jpg",
+    "title": "File:Ammonia tepida.jpg",
+    "author": "Scott Fay",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Ammonia_tepida.jpg"
+  },
+  "ghost-octopus": {
+    "file": "photos/ghost-octopus.jpg",
+    "title": "File:Octopus sp Timor.jpg",
+    "author": "Nhobgood Nick Hobgood",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Octopus_sp_Timor.jpg"
+  },
+  "giant-clam": {
+    "file": "photos/giant-clam.jpg",
+    "title": "File:Giant clam (Tridacna gigas) Michaelmas Cay.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giant_clam_(Tridacna_gigas)_Michaelmas_Cay.jpg"
+  },
+  "giant-isopod": {
+    "file": "photos/giant-isopod.jpg",
+    "title": "File:Bathynomus kensleyi and Bathynomus doederleinii NMMBA.jpg",
+    "author": "Tiouraren (Y.-C. Tsai)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathynomus_kensleyi_and_Bathynomus_doederleinii_NMMBA.jpg"
+  },
+  "giant-kelp": {
+    "file": "photos/giant-kelp.jpg",
+    "title": "File:Giantkelp2 300.jpg",
+    "author": "Unknown",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Giantkelp2_300.jpg"
+  },
+  "giant-pacific-octopus": {
+    "file": "photos/giant-pacific-octopus.jpg",
+    "title": "File:Enteroctopus dolfeini.jpg",
+    "author": "NOAA/R. N. Lea [1]",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dolfeini.jpg"
+  },
+  "giant-siphonophore": {
+    "file": "photos/giant-siphonophore.jpg",
+    "title": "File:Praya dubia (Giant siphonophore).jpg",
+    "author": "Catriona Munro, Stefan Siebert, Felipe Zapata, Mark Howison, Alejandro Damian-Serrano, Samuel H. Church, Freya E.Goetz, Philip R. Pugh, Steven H.D.Haddock, Case",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Praya_dubia_(Giant_siphonophore).jpg"
+  },
+  "giant-tube-worm": {
+    "file": "photos/giant-tube-worm.jpg",
+    "title": "File:Campagne HOT - Vers géants (Riftia pachyptila) (Ifremer 00530-64223 - 52381).jpg",
+    "author": "null",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Campagne_HOT_-_Vers_g%C3%A9ants_(Riftia_pachyptila)_(Ifremer_00530-64223_-_52381).jpg"
+  },
+  "glass-squid": {
+    "file": "photos/glass-squid.jpg",
+    "title": "File:Squidu.jpg",
+    "author": "The original uploader was Kils at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Squidu.jpg"
+  },
+  "goblin-shark": {
+    "file": "photos/goblin-shark.jpg",
+    "title": "File:Goblin shark (Mitsukurina owstoni).jpg",
+    "author": "Michigan State University/USFWS",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Goblin_shark_(Mitsukurina_owstoni).jpg"
+  },
+  "great-hammerhead-shark": {
+    "file": "photos/great-hammerhead-shark.jpg",
+    "title": "File:Great hammerhead2.jpg",
+    "author": "Albert kok",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_hammerhead2.jpg"
+  },
+  "great-white-shark": {
+    "file": "photos/great-white-shark.jpg",
+    "title": "File:White shark.jpg",
+    "author": "Pterantula (Terry Goss) at en.wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg"
+  },
+  "green-sea-turtle": {
+    "file": "photos/green-sea-turtle.jpg",
+    "title": "File:Green sea turtle (Chelonia mydas) Moorea.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+  },
+  "greenland-shark": {
+    "file": "photos/greenland-shark.jpg",
+    "title": "File:Somniosus microcephalus okeanos.jpg",
+    "author": "NOAA Okeanos Explorer Program",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg"
+  },
+  "gummy-squirrel": {
+    "file": "photos/gummy-squirrel.jpg",
+    "title": "File:Psychropotes longicauda NOAA.jpg",
+    "author": "NOAA Okeanos Explorer",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Psychropotes_longicauda_NOAA.jpg"
+  },
+  "hadal-tube-worms": {
+    "file": "photos/hadal-tube-worms.jpg",
+    "title": "File:Riftia tube worms Galapagos 2011.jpg",
+    "author": "NOAA Okeanos Explorer Program, Galapagos Rift Expedition 2011",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Riftia_tube_worms_Galapagos_2011.jpg"
+  },
+  "harbor-seal": {
+    "file": "photos/harbor-seal.jpg",
+    "title": "File:Common seal (Phoca vitulina) 2.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_seal_(Phoca_vitulina)_2.jpg"
+  },
+  "harp-sponge": {
+    "file": "photos/harp-sponge.jpg",
+    "title": "File:Expn7372 (39695069932).jpg",
+    "author": "NOAA Photo Library",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Expn7372_(39695069932).jpg"
+  },
+  "hatchetfish": {
+    "file": "photos/hatchetfish.jpg",
+    "title": "File:Argyropelecus lychnus SI.jpg",
+    "author": "Sandra Raredon/Smithsonian Institution",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Argyropelecus_lychnus_SI.jpg"
+  },
+  "highfin-lizardfish": {
+    "file": "photos/highfin-lizardfish.jpg",
+    "title": "File:Bathysaurus mollis.jpg",
+    "author": "NOAA/MBARI",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bathysaurus_mollis.jpg"
+  },
+  "humboldt-squid": {
+    "file": "photos/humboldt-squid.jpg",
+    "title": "File:Dosidicus gigas.jpg",
+    "author": "Image courtesy of NOAA/MBARI 2006",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dosidicus_gigas.jpg"
+  },
+  "humpback-whale": {
+    "file": "photos/humpback-whale.jpg",
+    "title": "File:Humpback whale breaching off Cabo San Lucas.jpg",
+    "author": "Juan Cruzado Cortés",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+  },
+  "japanese-spider-crab": {
+    "file": "photos/japanese-spider-crab.jpg",
+    "title": "File:Macrocheira kaempferi.jpg",
+    "author": "Lycaon (Hans Hillewaert)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Macrocheira_kaempferi.jpg"
+  },
+  "lanternfish": {
+    "file": "photos/lanternfish.jpg",
+    "title": "File:Myctophum punctatum1.jpg",
+    "author": "Emma Kissling",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Myctophum_punctatum1.jpg"
+  },
+  "leafy-sea-dragon": {
+    "file": "photos/leafy-sea-dragon.jpg",
+    "title": "File:Leafy Seadragon on Kangaroo Island.jpg",
+    "author": "James Rosindell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg"
+  },
+  "leatherback-sea-turtle": {
+    "file": "photos/leatherback-sea-turtle.jpg",
+    "title": "File:Leatherback sea turtle Tinglar, USVI (5839996547).jpg",
+    "author": "U.S. Fish and Wildlife Service Southeast Region",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Leatherback_sea_turtle_Tinglar,_USVI_(5839996547).jpg"
+  },
+  "lionfish": {
+    "file": "photos/lionfish.jpg",
+    "title": "File:Pterois volitans Manado-e edit.jpg",
+    "author": "Photo by Jens Petersen, Edited by User:Olegiwit (cloned in part of fins) and Fir0002 (removed spots and noise)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_Manado-e_edit.jpg"
+  },
+  "lions-mane-jellyfish": {
+    "file": "photos/lions-mane-jellyfish.jpg",
+    "title": "File:Lion's mane jellyfish in Gullmarn fjord at Sämstad 7.jpg",
+    "author": "W.carter",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_7.jpg"
+  },
+  "manta-ray": {
+    "file": "photos/manta-ray.jpg",
+    "title": "File:Manta birostris-Thailand4.jpg",
+    "author": "jon hanson from london, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manta_birostris-Thailand4.jpg"
+  },
+  "moon-jellyfish": {
+    "file": "photos/moon-jellyfish.jpg",
+    "title": "File:Aurelia aurita (Cnidaria) Luc Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg"
+  },
+  "northern-elephant-seal": {
+    "file": "photos/northern-elephant-seal.jpg",
+    "title": "File:Mating scene with elevated Alpha Male. Elephant Seals of Piedras Blancas.jpg",
+    "author": "Mike Baird",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mating_scene_with_elevated_Alpha_Male._Elephant_Seals_of_Piedras_Blancas.jpg"
+  },
+  "nudibranch": {
+    "file": "photos/nudibranch.jpg",
+    "title": "File:Berghia coerulescens (Laurillard, 1830).jpg",
+    "author": "Géry PARENT",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Berghia_coerulescens_(Laurillard,_1830).jpg"
+  },
+  "ocean-sunfish": {
+    "file": "photos/ocean-sunfish.jpg",
+    "title": "File:Mola mola.jpg",
+    "author": "U.S. National Oceanic and Atmospheric Administration",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+  },
+  "orca": {
+    "file": "photos/orca.jpg",
+    "title": "File:Killerwhales jumping.jpg",
+    "author": "Robert Pittman",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+  },
+  "pacific-sea-nettle": {
+    "file": "photos/pacific-sea-nettle.jpg",
+    "title": "File:Sea nettle (Chrysaora fuscescens) 2.jpg",
+    "author": "Ed Bierman from Redwood City, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_nettle_(Chrysaora_fuscescens)_2.jpg"
+  },
+  "parrotfish": {
+    "file": "photos/parrotfish.jpg",
+    "title": "File:Stoplight-parrotfish.jpg",
+    "author": "Adona9 at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Stoplight-parrotfish.jpg"
+  },
+  "plastic-amphipod": {
+    "file": "photos/plastic-amphipod.jpg",
+    "title": "File:Eurythenes plasticus (10.11646-zootaxa.4748.1.9) Figure 4 (cropped-female).jpg",
+    "author": "WESTON, J.N.J. et al. 2020. New species of Eurythenes from hadal depths of the Mariana Trench, Pacific Ocean (Crustacea: Amphipoda). Zootaxa 4851(1): 151–162.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurythenes_plasticus_(10.11646-zootaxa.4748.1.9)_Figure_4_(cropped-female).jpg"
+  },
+  "pompeii-worm": {
+    "file": "photos/pompeii-worm.jpg",
+    "title": "File:Alvinella pompejana01.jpg",
+    "author": "National Science Foundation (University of Delaware College of Marine Studies)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alvinella_pompejana01.jpg"
+  },
+  "portuguese-man-o-war": {
+    "file": "photos/portuguese-man-o-war.jpg",
+    "title": "File:Portuguese Man-O-War (Physalia physalis).jpg",
+    "author": "Image courtesy of Islands in the Sea 2002, NOAA/OER.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg"
+  },
+  "pufferfish": {
+    "file": "photos/pufferfish.jpg",
+    "title": "File:Tetraodon-hispidus.jpg",
+    "author": "National Oceanic and Atmospheric Administration",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tetraodon-hispidus.jpg"
+  },
+  "purple-sea-urchin": {
+    "file": "photos/purple-sea-urchin.jpg",
+    "title": "File:Urchin (9398869414).jpg",
+    "author": "Ed Bierman from CA, usa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Urchin_(9398869414).jpg"
+  },
+  "reef-building-coral": {
+    "file": "photos/reef-building-coral.jpg",
+    "title": "File:Coral Outcrop Flynn Reef.jpg",
+    "author": "Toby Hudson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg"
+  },
+  "scaly-foot-snail": {
+    "file": "photos/scaly-foot-snail.jpg",
+    "title": "File:Three populations of Chrysomallon squamiferum.jpg",
+    "author": "Chong Chen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Three_populations_of_Chrysomallon_squamiferum.jpg"
+  },
+  "scavenger-amphipod": {
+    "file": "photos/scavenger-amphipod.jpg",
+    "title": "File:Eurythenes gryllus - Castelnau.jpg",
+    "author": "François-Louis Laporte, comte de Castelnau",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurythenes_gryllus_-_Castelnau.jpg"
+  },
+  "sea-angel": {
+    "file": "photos/sea-angel.jpg",
+    "title": "File:Clione limacina by NOAA.jpg",
+    "author": "Kevin Raskoff, Hidden Ocean 2005 Expedition: NOAA Office of Ocean Exploration.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Clione_limacina_by_NOAA.jpg"
+  },
+  "sea-otter": {
+    "file": "photos/sea-otter.jpg",
+    "title": "File:Sea Otter (Enhydra lutris) (25169790524) crop.jpg",
+    "author": "Marshal Hedin from San Diego",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
+  },
+  "sea-star": {
+    "file": "photos/sea-star.jpg",
+    "title": "File:Asterias rubens.jpg",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg"
+  },
+  "seahorse": {
+    "file": "photos/seahorse.jpg",
+    "title": "File:Hippocampus hippocampus (on Ascophyllum nodosum).jpg",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg"
+  },
+  "sloane-viperfish": {
+    "file": "photos/sloane-viperfish.jpg",
+    "title": "File:Messina Straits Chauliodus sloani.jpg",
+    "author": "Edd48",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Messina_Straits_Chauliodus_sloani.jpg"
+  },
+  "sperm-whale": {
+    "file": "photos/sperm-whale.jpg",
+    "title": "File:Mother and baby sperm whale.jpg",
+    "author": "Gabriel Barathieu",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg"
+  },
+  "spotted-eagle-ray": {
+    "file": "photos/spotted-eagle-ray.jpg",
+    "title": "File:Eagle Ray Turks and Caicos Dec 15 2006.JPG",
+    "author": "the manta ray had a family",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Eagle_Ray_Turks_and_Caicos_Dec_15_2006.JPG"
+  },
+  "supergiant-amphipod": {
+    "file": "photos/supergiant-amphipod.jpg",
+    "title": "File:Alicella gigantea Japan Trench 2022.jpg",
+    "author": "Hadal Zone",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alicella_gigantea_Japan_Trench_2022.jpg"
+  },
+  "swimming-sea-cucumber": {
+    "file": "photos/swimming-sea-cucumber.jpg",
+    "title": "File:Enypniastes sp.jpg",
+    "author": "Image courtesy of Expedition to the Deep Slope 2007.",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Enypniastes_sp.jpg"
+  },
+  "swordfish": {
+    "file": "photos/swordfish.jpg",
+    "title": "File:Xiphias gladius Linnaeus, 1758 2599925021.jpg",
+    "author": "Naturalis Biodiversity Center",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_Linnaeus,_1758_2599925021.jpg"
+  },
+  "triplewart-seadevil": {
+    "file": "photos/triplewart-seadevil.jpg",
+    "title": "File:BMC - Ceratiidae-Cryptopsaras.couesii.jpg",
+    "author": "Masaki Miya et al.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BMC_-_Ceratiidae-Cryptopsaras.couesii.jpg"
+  },
+  "tripod-fish": {
+    "file": "photos/tripod-fish.jpg",
+    "title": "File:Campagne BIOZAIRE 2 - Poisson trépied ou poisson tripode (Ifremer 00574-68561) 1.jpg",
+    "author": "null",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Campagne_BIOZAIRE_2_-_Poisson_tr%C3%A9pied_ou_poisson_tripode_(Ifremer_00574-68561)_1.jpg"
+  },
+  "vampire-squid": {
+    "file": "photos/vampire-squid.jpg",
+    "title": "File:Vampyroteuthis illustration.jpg",
+    "author": "Carl Chun",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vampyroteuthis_illustration.jpg"
+  },
+  "velvet-belly-lantern-shark": {
+    "file": "photos/velvet-belly-lantern-shark.jpg",
+    "title": "File:Velvet Belly Lanternshark.jpg",
+    "author": "Vsevolod Rudyi",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Velvet_Belly_Lanternshark.jpg"
+  },
+  "whale-shark": {
+    "file": "photos/whale-shark.jpg",
+    "title": "File:Similan Dive Center - great whale shark.jpg",
+    "author": "Abe Khao Lak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg"
+  },
+  "xenophyophore": {
+    "file": "photos/xenophyophore.jpg",
+    "title": "File:XenophyophoreNOAA.jpg",
+    "author": "NOAA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:XenophyophoreNOAA.jpg"
+  },
+  "yeti-crab": {
+    "file": "photos/yeti-crab.jpg",
+    "title": "File:Yeti crab.jpg",
+    "author": "Andrew Thurber, Oregon State University",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yeti_crab.jpg"
+  }
+}
